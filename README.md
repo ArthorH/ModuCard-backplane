@@ -1,4 +1,7 @@
 # ModuCard System active backplane board
+
+**Documentation and blog: [moducard.org](https://moducard.org)**
+
 ![obraz](https://github.com/user-attachments/assets/79692844-bbd5-4769-88aa-ef009ccf8458)
 ## Project Status: **Finished**  
 **Design** ✅ — **Fabrication** ✅ — **Assembly** ✅ — **Bringup** ✅ — **Testing** ✅  
